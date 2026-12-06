@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Hi, I'm Sudiksha Kathuria" width="100%">
 </div>
 
-Looking for **SDE and ML/DS internships for Summer 2027**.
+Looking for **Data Science internships for Summer 2027**.
 
 ## About me
 
