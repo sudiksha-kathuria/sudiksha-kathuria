@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Hi, I'm Sudiksha Kathuria" width="100%">
 </div>
 
-Looking for **Data Science or Software Development internships for Summer 2027**.
+Looking for **Data Science / Software Development internships for Summer 2027**.
 
 ## About me
 
