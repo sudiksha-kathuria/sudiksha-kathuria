@@ -21,7 +21,7 @@ I'm a Computer Science Engineering undergraduate at Vellore Institute of Technol
 ## Tech stack
 
 **Languages**<br>
-<img src="assets/tech-ml.svg?v=3" alt="Python, R, Java, JavaScript, TypeScript">
+<img src="assets/tech-languages.svg?v=3" alt="Python, R, Java, JavaScript, TypeScript">
 
 **ML and Data Science**<br>
 <img src="assets/tech-ml.svg?v=3" alt="pandas, NumPy, scikit-learn, PyTorch, TensorFlow">
