@@ -48,7 +48,7 @@ I'm a Computer Science Engineering undergraduate at Vellore Institute of Technol
 
 ## Education
 
-B.Tech in Computer Science Engineering, VIT Vellore. CGPA 9.16/10
+B.Tech in Computer Science Engineering, VIT Vellore. CGPA 9.24/10
 
 ## Connect
 
