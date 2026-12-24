@@ -52,4 +52,4 @@ B.Tech in Computer Science Engineering, VIT Vellore. CGPA 9.24/10
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/sudiksha-kathuria/) · [Resume](https://drive.google.com/file/d/1PDB8B2CxzIPi0ybonOKiB4KohOJHGlHd/view?usp=drive_link) · [Portfolio](https://sudiksha-psi.vercel.app/) · [Email](mailto:kathuriasudiksha@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sudiksha-kathuria/)  · [Email](mailto:kathuriasudiksha@gmail.com)
